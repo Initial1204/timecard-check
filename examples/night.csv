@@ -1,0 +1,4 @@
+Day,Clock in,Clock out,Ends next day,Unpaid minutes,Paid minutes,Decimal hours
+Monday,09:00,17:00,No,30,450,7.50
+Friday,22:00,06:00,Yes,45,435,7.25
+Total,,,,,885,14.75

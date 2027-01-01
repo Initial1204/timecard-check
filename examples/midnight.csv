@@ -1,0 +1,4 @@
+Day,Clock in,Clock out,Ends next day,Unpaid minutes,Paid minutes,Decimal hours,Lunch out,Back in
+Wednesday,22:00,06:00,Yes,30,450,7.50,23:45,00:15
+Thursday,21:00,03:00,Yes,0,360,6.00,,
+Total,,,,,810,13.50,,
